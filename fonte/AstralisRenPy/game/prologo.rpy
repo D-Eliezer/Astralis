@@ -9,6 +9,9 @@ define amiga_nome = "Yuna"
 ## A amiga de infância. As imagens ficam em images/characters ("amiga angry.png" etc.).
 define amiga = Character("[amiga_nome]", color="#E0704A", image="amiga", callback=voice_blip)
 
+## Texto do ronco, sem o som de digitação.
+define ronco = Character(None, what_italic=True, what_color="#D6E6EA")
+
 ## Grito da mãe: texto maior e a tela treme.
 define mae_grito = Character("Mãe", color="#FFB38A", what_size=44, what_bold=True, callback=voice_blip)
 
@@ -18,9 +21,10 @@ label prologo:
     pause 1.0
 
     "..."
-    "Escuridão. Quentinha, macia. O tipo de escuridão que só existe embaixo de um cobertor."
-
+    play sound "audio/sfx/snore.wav" loop
+    ronco "{cps=8}Zzzzzz...{/cps}"
     mae "{i}[nome]...{/i}"
+    stop sound fadeout 0.5
     mae "[nome], acorda! Você vai se atrasar!"
 
     menu:
