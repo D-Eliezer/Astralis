@@ -255,6 +255,7 @@ screen quick_menu():
             textbutton _("Q.Salvar") action QuickSave()
             textbutton _("Q.Carregar") action QuickLoad()
             textbutton _("Prefs") action ShowMenu('preferences')
+            textbutton _("Reiniciar") action Confirm(_("Recomeçar o jogo do início?\nO que não foi salvo será perdido."), Function(renpy.full_restart, label="start"))
 
 
 ## Esse código garante que a tela quick_menu seja exibida no jogo, sempre que o
@@ -322,6 +323,8 @@ screen navigation():
         elif not main_menu:
 
             textbutton _("Menu principal") action MainMenu()
+
+            textbutton _("Reiniciar") action Confirm(_("Recomeçar o jogo do início?\nO que não foi salvo será perdido."), Function(renpy.full_restart, label="start"))
 
         textbutton _("Sobre") action ShowMenu("about")
 
