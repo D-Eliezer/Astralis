@@ -256,6 +256,8 @@ screen quick_menu():
             textbutton _("Q.Carregar") action QuickLoad()
             textbutton _("Prefs") action ShowMenu('preferences')
             textbutton _("Reiniciar") action Confirm(_("Recomeçar o jogo do início?\nO que não foi salvo será perdido."), Function(renpy.full_restart, label="start"))
+            if dev_mode:
+                textbutton _("Cenas") action Show("dev_cenas")
 
 
 ## Esse código garante que a tela quick_menu seja exibida no jogo, sempre que o

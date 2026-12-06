@@ -44,6 +44,9 @@ label prologo:
     ronco "{cps=8}Zzzzzz...{/cps}"
     mae "{i}Filho...{/i}"
     stop sound fadeout 0.5
+
+label pr_acorda:
+    scene black
     mae "Filho, acorda! Você vai se atrasar!"
 
     # Ele abre os olhos e vê o quarto.
@@ -60,11 +63,14 @@ label prologo:
             $ renpy.pause(1.2, hard=True)
             "Você prende a respiração e fica imóvel, como se isso fosse te deixar invisível."
 
+label pr_escada:
     scene black
     play sound "audio/sfx/escadas.mp3"
     with hpunch
     "Passos pesados na escada. Cada degrau soa como uma contagem regressiva."
 
+label pr_grito:
+    scene black
     play sound "audio/sfx/hit.wav"
     with vpunch
     mae_grito "FILHO! É o seu PRIMEIRO DIA de aula e você ainda está na cama?!"
@@ -75,6 +81,8 @@ label prologo:
 
     mae "Ela já tocou a campainha três vezes, filho. TRÊS."
 
+label pr_levantar:
+    scene black
     "O nome dela atravessa o sono como um balde de água fria."
     "[amiga_nome]. Sua amiga de infância. A mesma que nunca se atrasou para nada na vida inteira."
 
@@ -86,6 +94,8 @@ label prologo:
             with hpunch
             mae_grito "Eu tô OUVINDO você não levantar!"
 
+label pr_final:
+    scene black
     "Lá fora, uma voz conhecida grita seu nome, meio irritada, meio rindo."
 
     ## Continuação: aqui entra a próxima parte da nova história.
