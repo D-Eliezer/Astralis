@@ -7,6 +7,7 @@ define DEV_CENAS = [
     ("prologo", "Prólogo — começo (ronco)"),
     ("pr_acorda", "Prólogo — a mãe chama / olhos abrem"),
     ("pr_escada", "Prólogo — passos na escada"),
+    ("pr_porta", "Prólogo — batida na porta"),
     ("pr_grito", "Prólogo — a mãe grita"),
     ("pr_levantar", "Prólogo — levantar da cama"),
     ("pr_final", "Prólogo — a amiga grita lá fora"),

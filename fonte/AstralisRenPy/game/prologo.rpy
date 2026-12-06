@@ -69,6 +69,15 @@ label pr_escada:
     with hpunch
     "Passos pesados na escada. Cada degrau soa como uma contagem regressiva."
 
+label pr_porta:
+    # Batida forte na porta, sem texto.
+    scene black
+    window hide
+    play sound "audio/sfx/bater_porta.wav"
+    with vpunch
+    $ renpy.pause(0.9, hard=True)
+    window show
+
 label pr_grito:
     scene black
     play sound "audio/sfx/hit.wav"
