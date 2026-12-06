@@ -61,7 +61,7 @@ label prologo:
             "Você prende a respiração e fica imóvel, como se isso fosse te deixar invisível."
 
     scene black
-    play sound "audio/sfx/heavy.wav"
+    play sound "audio/sfx/escadas.mp3"
     with hpunch
     "Passos pesados na escada. Cada degrau soa como uma contagem regressiva."
 
