@@ -54,7 +54,7 @@ label prologo:
         "Só mais cinco minutinhos...":
             scene olho_fecha
             $ renpy.pause(1.2, hard=True)
-            "Você puxa o cobertor até a cabeça. A escuridão fica ainda mais confortável."
+            "Você fecha os olhos novamente..."
         "Fingir que não ouviu":
             scene olho_fecha
             $ renpy.pause(1.2, hard=True)
