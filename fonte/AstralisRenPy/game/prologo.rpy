@@ -34,6 +34,10 @@ image olho_fecha:
     pause 0.1
     Solid("#000") with Dissolve(0.3)
 
+## Canal próprio para os passos repetirem até o jogador avançar o texto.
+init python:
+    renpy.music.register_channel("passos", "sfx", loop=True)
+
 label prologo:
     scene black
     stop music fadeout 1.0
@@ -61,9 +65,10 @@ label prologo:
             "Você prende a respiração e fica imóvel, como se isso fosse te deixar invisível."
 
     scene black
-    play sound "audio/sfx/escadas.mp3"
+    play passos "audio/sfx/escadas_loop.ogg" fadein 0.2
     with hpunch
     "Passos pesados na escada. Cada degrau soa como uma contagem regressiva."
+    stop passos fadeout 0.4
 
     play sound "audio/sfx/hit.wav"
     with vpunch
