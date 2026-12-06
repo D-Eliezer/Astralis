@@ -15,6 +15,25 @@ define ronco = Character(None, what_italic=True, what_color="#D6E6EA")
 ## Grito da mãe: texto maior e a tela treme.
 define mae_grito = Character("Mãe", color="#FFB38A", what_size=44, what_bold=True, callback=voice_blip)
 
+## Animação dos olhos abrindo e fechando (imagens em images/eye).
+image olho_abre:
+    Solid("#000")
+    "olho 0" with Dissolve(0.3)
+    pause 0.2
+    "olho 1" with Dissolve(0.3)
+    pause 0.15
+    "olho 2" with Dissolve(0.3)
+    pause 0.1
+    "olho 3" with Dissolve(0.4)
+
+image olho_fecha:
+    "olho 3"
+    "olho 4" with Dissolve(0.25)
+    pause 0.1
+    "olho 5" with Dissolve(0.25)
+    pause 0.1
+    Solid("#000") with Dissolve(0.3)
+
 label prologo:
     scene black
     stop music fadeout 1.0
@@ -27,12 +46,21 @@ label prologo:
     stop sound fadeout 0.5
     mae "Filho, acorda! Você vai se atrasar!"
 
+    # Ele abre os olhos e vê o quarto.
+    scene olho_abre
+    $ renpy.pause(2.2, hard=True)
+
     menu:
         "Só mais cinco minutinhos...":
+            scene olho_fecha
+            $ renpy.pause(1.2, hard=True)
             "Você puxa o cobertor até a cabeça. A escuridão fica ainda mais confortável."
         "Fingir que não ouviu":
+            scene olho_fecha
+            $ renpy.pause(1.2, hard=True)
             "Você prende a respiração e fica imóvel, como se isso fosse te deixar invisível."
 
+    scene black
     play sound "audio/sfx/heavy.wav"
     with hpunch
     "Passos pesados na escada. Cada degrau soa como uma contagem regressiva."
