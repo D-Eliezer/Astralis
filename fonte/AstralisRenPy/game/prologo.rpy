@@ -65,7 +65,7 @@ label prologo:
             "Você prende a respiração e fica imóvel, como se isso fosse te deixar invisível."
 
     scene black
-    play passos "audio/sfx/escadas_loop.ogg" fadein 0.2
+    play passos "audio/sfx/escadas_loop.wav" fadein 0.2
     with hpunch
     "Passos pesados na escada. Cada degrau soa como uma contagem regressiva."
     stop passos fadeout 0.4
