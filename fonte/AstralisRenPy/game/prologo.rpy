@@ -23,9 +23,9 @@ label prologo:
     "..."
     play sound "audio/sfx/snore.wav" loop
     ronco "{cps=8}Zzzzzz...{/cps}"
-    mae "{i}[nome]...{/i}"
+    mae "{i}Filho...{/i}"
     stop sound fadeout 0.5
-    mae "[nome], acorda! Você vai se atrasar!"
+    mae "Filho, acorda! Você vai se atrasar!"
 
     menu:
         "Só mais cinco minutinhos...":
@@ -39,13 +39,13 @@ label prologo:
 
     play sound "audio/sfx/hit.wav"
     with vpunch
-    mae_grito "[nome!u]! É o seu PRIMEIRO DIA de aula e você ainda está na cama?!"
+    mae_grito "FILHO! É o seu PRIMEIRO DIA de aula e você ainda está na cama?!"
 
     play sound "audio/sfx/hit.wav"
     with hpunch
     mae_grito "A [amiga_nome] está te esperando lá fora faz quinze minutos!"
 
-    mae "Ela já tocou a campainha três vezes, [nome]. TRÊS."
+    mae "Ela já tocou a campainha três vezes, filho. TRÊS."
 
     "O nome dela atravessa o sono como um balde de água fria."
     "[amiga_nome]. Sua amiga de infância. A mesma que nunca se atrasou para nada na vida inteira."
