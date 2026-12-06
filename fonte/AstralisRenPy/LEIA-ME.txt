@@ -1,0 +1,48 @@
+ASTRALIS: O FORASTEIRO DA ACADEMIA ESTELAR — projeto Ren'Py
+=============================================================
+
+COMO JOGAR NO COMPUTADOR
+1. Baixe o Ren'Py em https://www.renpy.org/latest.html
+   (versão Windows: "renpy-8.6.2-sdk.7z.exe"). Dê dois cliques para extrair numa pasta.
+2. Extraia este zip e coloque a pasta "AstralisRenPy" DENTRO da pasta do Ren'Py
+   (ao lado de "the_question" e "tutorial").
+3. Abra o renpy.exe. Na lista "Projetos", clique em "AstralisRenPy" e depois em "Launch Project" (ou "Iniciar projeto", se o Ren'Py estiver em português).
+   (Se não aparecer, clique em "refresh" embaixo da lista.)
+
+GERAR O APP ANDROID
+1. No Ren'Py, selecione o projeto e clique em "Android".
+2. Na primeira vez, clique em "Install SDK" e espere (ele baixa o Java e o Android sozinho).
+3. Clique em "Configure" e responda às perguntas (nome do app: Astralis, pacote: por exemplo com.seunome.astralis).
+4. Ligue o celular no computador com o modo desenvolvedor e a depuração USB ativados
+   e clique em "Build, Install & Launch". Ou use "Build Package" para gerar o arquivo .apk.
+
+ONDE MEXER (abra os arquivos .rpy no Bloco de Notas ou pelo botão "Editar arquivo" do Ren'Py)
+- game/story.rpy ...... a história: falas, escolhas, condições e finais. Cada "label" é uma cena.
+- game/script.rpy ..... personagens (nome e cor), atributos, avisos "+1", ficha e tela de final.
+- game/duel.rpy ....... regras e tela dos duelos (vida, dano, inimigos).
+- game/images/bg ...... cenários (1920x1080). Ex.: "bg garden.png".
+- game/images/characters ... personagens com fundo transparente. Ex.: "sena shy.png".
+  Humores: neutral, smile, happy, shy, smug, sad, serious, cold, angry, surprised.
+- game/audio .......... músicas (calm, dream, tense) e efeitos sonoros.
+- game/gui.rpy ........ cores e fontes da interface.
+
+A arte atual é provisória: para deixar o jogo mais bonito, troque os PNGs por arte anime
+mantendo os mesmos nomes de arquivo.
+
+EXEMPLOS NO ROTEIRO
+    sena happy "Obrigada!"          -> Sena fala, com a imagem "sena happy"
+    "Texto do narrador."
+    p "Fala do jogador, [nome]."
+    $ fx(af_sena=2, poder=1)        -> muda afeto/atributos e mostra o aviso
+    if af_ren >= 6:                  -> condição
+    $ flag('pista')  /  if 'pista' in flags:
+
+POSES DA DIRETORA (orv)
+  Expressões: neutral, smile (acenando), happy (braços abertos), shy (suspiro, mão no peito),
+  smug (sorriso, mão estendida), sad (mão no rosto), serious (braços cruzados), cold (olhar de lado),
+  angry (apontando), surprised (assustada).
+  Poses extras: think (pensando), bow (gesto gentil), lecture (dedo erguido), read (lendo livro),
+  determined (punho fechado), glare (braços cruzados, brava), clipboard (prancheta), shrug (mãos abertas),
+  pose (mão na cintura), pockets (mãos no bolso).
+  Corpo inteiro: full, back (de costas), profile (de perfil), sit (sentada).
+  Exemplo:  orv read "Interessante..."
